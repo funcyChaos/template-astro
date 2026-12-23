@@ -1,0 +1,24 @@
+.page-main{
+    min-height: 100%;
+    display: grid;
+    grid-template-columns: 1fr 80ch 1fr;
+    grid-template-rows: 100px 1fr 100px;
+    grid-template-areas:
+        "header header header"
+        ". content ."
+        "footer footer footer"
+    ;
+    gap: 2rem;
+    header.header-main{
+        grid-area: header;
+        border: dashed;
+    }
+    main.content-main{
+        grid-area: content;
+        border: dashed;
+    }
+    footer.footer-main{
+        grid-area: footer;
+        border: dashed;
+    }
+}
