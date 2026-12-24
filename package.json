@@ -12,7 +12,10 @@
     "astro": "astro"
   },
   "dependencies": {
-    "astro": "^7.5.2"
+    "@astrojs/alpinejs": "^1.0.0",
+    "@types/alpinejs": "^3.17.0",
+    "astro": "^7.5.2",
+    "htmx.org": "^2.0.11"
   },
   "devDependencies": {
     "sass-embedded": "^1.109.0"

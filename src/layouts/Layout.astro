@@ -9,17 +9,34 @@ import '../sass/main.scss';
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<link rel="icon" href="/favicon.ico" />
 		<meta name="generator" content={Astro.generator} />
-		<title>Astro Basics</title>
+		<title>Astro Template</title>
+		<script>
+			import htmx from "htmx.org"
+			window.htmx = htmx
+		</script>
 	</head>
 	<body>
 		<div class="page-main">
-			<header class="header-main">
-				header
+			<header class="header-main" x-data>
+				<div class="wrapper-logo">
+					logo
+				</div>
+				<nav class="nav-main">
+					<ul class="menu-header-main">
+						<li>
+							<a href="/">About</a>
+						</li>
+						<li>
+							<a href="/">Contact</a>
+						</li>
+					</ul>
+				</nav>
 			</header>
 			<slot />
 			<footer class="footer-main">
 				footer
 			</footer>
 		</div>
+		<script src="../scripts/header.js"></script>
 	</body>
 </html>
